@@ -61,7 +61,8 @@ hrdscout/output/ROC_curves_per_ratio.pdf
 hrdscout/output/ROC_per_power.csv
 hrdscout/HRD
 hrdscout/HRD_main
-figures/clean_notebooks/data
+figures/clean_notebooks/data/*
+!figures/clean_notebooks/data/ReviewerFig_R1_ridge_by_genotype/
 000_oficial_GEL_data
 # Re-revision working directory (Aug 2026) — regenerable, kept local only
 000_re_revision_Aug26/
