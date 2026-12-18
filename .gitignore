@@ -8,8 +8,6 @@ build/
 dist/
 *.egg-info/
 
-# Claude session notes
-.claude/
 temp/
 raw_input_data/
 HRDTimer_PreProcess/
