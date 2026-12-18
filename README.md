@@ -86,6 +86,13 @@ The `example_workflow.ipynb` demonstrates typical HRDTimer analyses using the `e
 - **Timing analyses:** Inferring the timing of Whole-Genome Duplication (WGD) and the onset of Homologous Recombination Deficiency (HRD) on a molecular time scale
 - **Age translation:** Converting molecular timing to human age using inferred SBS1 acceleration models
 
+Notebooks reproducing the manuscript figures are in [figures/clean_notebooks/](figures/clean_notebooks/).
+Among them, [`SuppFig_multiplicity_resampling.ipynb`](figures/clean_notebooks/SuppFig_multiplicity_resampling.ipynb)
+reproduces the Supplementary Figure S31 analysis, in which each mutation's multiplicity is
+resampled from its posterior in every replicate rather than entering as a fixed weight. It runs
+on the bundled `example_data/` VCFs; repeating it on the full PCAWG cohort requires the somatic
+calls described in the paper's data availability statement.
+
 ## HRDScout
 
 HRDScout is the random-forest classifier that assigns HRD probabilities to individual cells
