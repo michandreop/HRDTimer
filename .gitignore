@@ -33,11 +33,14 @@ R/
 figures/output/
 figures/supplemental_tables_v2/Supplementary_Tables_descriptions.docx
 
-# hrdscout — keep only the overview notebook, de-identified example cells,
-# pre-computed model artefacts, and the small output CSVs needed to run it.
-# Everything else (labeled inputs, secondary notebooks, tree files, bulk outputs)
-# is excluded.
-hrdscout/input/
+# hrdscout — keep the notebooks, de-identified example cells, pre-computed model
+# artefacts, the small output CSVs needed to run them, and the three catalogues
+# the synthetic training matrix is built from. Everything else (secondary
+# notebooks, tree files, bulk outputs) is excluded.
+hrdscout/input/*
+!hrdscout/input/snv_catalogue_combined.csv
+!hrdscout/input/indel_catalogue_combined.csv
+!hrdscout/input/breast.labels.250227.csv
 hrdscout/trees_n21_Feb25/
 hrdscout/HRDScout_grouped_CV_R5.9M.ipynb
 hrdscout/HRDScout_performance_metrics.ipynb
@@ -56,7 +59,6 @@ hrdscout/output/PR_per_downsampling_ratio.csv
 hrdscout/output/PR_per_downsampling_ratio_reproduced.csv
 hrdscout/output/ROC_curves_per_ratio.pdf
 hrdscout/output/ROC_per_power.csv
-hrdscout/output/LABELED_synthetic_training_matrix.csv
 hrdscout/HRD
 hrdscout/HRD_main
 figures/clean_notebooks/data
@@ -79,3 +81,6 @@ data/output/to_delete/
 
 # Jupyter autosave clutter.
 .ipynb_checkpoints/
+
+# local copies of submission documents for checking
+.miscdocscheck/

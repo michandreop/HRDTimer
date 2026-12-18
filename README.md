@@ -100,9 +100,10 @@ profiled by scNanoSeq. Its notebooks live in [hrdscout/](hrdscout/):
   audit and the metric panel under random, grouped and nested-grouped CV side by side.
 
 > The labelled synthetic training matrix (`hrdscout/output/LABELED_synthetic_training_matrix.csv`)
-> is excluded from version control because it is derived from restricted PCAWG data. Both
-> notebooks retain the cell outputs from the runs reported in the manuscript; place the matrix
-> in `hrdscout/output/` to re-execute them.
+> is tracked in the repository, and can be rebuilt from the mutation catalogues in
+> `hrdscout/input/`: the multinomial draw is deterministic at `random_state=0` and reproduces
+> the tracked file exactly. Both notebooks retain the cell outputs from the runs reported in
+> the manuscript.
 
 ## Citation
 
