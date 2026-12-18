@@ -7,7 +7,7 @@ name = "hrdtimer"
 version = "0.1.0"
 description = "Timing of homologous recombination deficiency (HRD) and whole-genome doubling (WGD) in tumors."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { file = "LICENSE" }
 authors = [{ name = "Michail Andreopoulos", email = "michail_andreopoulos@g.harvard.edu" }]
 keywords = ["bioinformatics", "cancer genomics", "HRD", "WGD", "mutation timing", "signatures"]
@@ -17,7 +17,6 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Topic :: Scientific/Engineering :: Bio-Informatics",
