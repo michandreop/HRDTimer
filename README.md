@@ -93,6 +93,10 @@ resampled from its posterior in every replicate rather than entering as a fixed 
 on the bundled `example_data/` VCFs; repeating it on the full PCAWG cohort requires the somatic
 calls described in the paper's data availability statement.
 
+Input files for the notebooks based on scNanoSeq data (Figure 6 and the germline decontamination,
+BULKCOV and trunk downsampling supplementary figures) are not included; these notebooks retain
+their cell outputs.
+
 ## HRDScout
 
 HRDScout is the random-forest classifier that assigns HRD probabilities to individual cells
