@@ -1,7 +1,7 @@
 # old_to_keep
 
 Files from data/output/ carrying information NOT present in the new supplemental tables
-(figures/supplemental_tables_v2). Original relative paths preserved.
+(figures/supplemental_tables). Original relative paths preserved.
 
 - `HRDTimer_filters.csv` — Per-sample early/late/NA SBS1&SBS3 exposure bounds (QC-filter tracks, Fig S13). NOT in supp tables.
 - `SuppFig7_exposure_summary.csv` — Per-sample early/late/NA exposures for ALL signatures + CIs. Supp tables tabulate only SBS1/SBS3.
